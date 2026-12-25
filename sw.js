@@ -1,5 +1,5 @@
 // Офлайн-режим: сначала сеть (чтобы сразу видеть новую версию), без сети — копия из кэша.
-const CACHE = 'myata-train-b2761bff';
+const CACHE = 'myata-train-eb8b7954';
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
